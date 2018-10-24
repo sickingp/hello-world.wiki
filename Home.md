@@ -5,6 +5,10 @@ Welcome to the hello-world wiki!
 
 # Main Title
 
+| **Off Season** |Tuesdays and Thursdays - 3:00-6:00| 
+|:---: | :--- |
+| **Season** |**Tuesdays, Thursdays - to be decided**|
+
 ## Subtitle
 I **think** that it is very important, _but I'm not sure_.
 
