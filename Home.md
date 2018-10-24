@@ -9,6 +9,8 @@ Welcome to the hello-world wiki!
 |:---: | :--- |
 | **Season** |**Tuesdays, Thursdays - to be decided**|
 
+[next page](Subpage)
+
 ## Subtitle
 I **think** that it is very important, _but I'm not sure_.
 
