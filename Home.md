@@ -9,3 +9,9 @@ What do you think about the new `getSubsystemByName()` function? Pick one of the
 1. Agree
 1. Disagree
 1. Not sure
+
+The following people are on call this weekend:
+* Bob
+* Fred
+* Jill
+* Frank
