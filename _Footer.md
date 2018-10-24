@@ -1,0 +1,1 @@
+_Paul Sicking, All rights reserved_
