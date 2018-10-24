@@ -5,4 +5,7 @@ Welcome to the hello-world wiki!
 ## Subtitle
 I **think** that it is very important, but I'm not sure.
 
-What do you think about the new `getSubsystemByName()` function?
+What do you think about the new `getSubsystemByName()` function? Pick one of the following responses:
+1. Agree
+1. Disagree
+1. Not sure
