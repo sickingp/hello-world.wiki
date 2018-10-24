@@ -15,3 +15,5 @@ The following people are on call this weekend:
 * Fred
 * Jill
 * Frank
+
+If you're not sure what it is, just [search](http://www.google.com)for it.
