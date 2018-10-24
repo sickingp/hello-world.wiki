@@ -6,7 +6,7 @@ Welcome to the hello-world wiki!
 # Main Title
 
 ## Subtitle
-I **think** that it is very important, but I'm not sure.
+I **think** that it is very important, _but I'm not sure_.
 
 What do you think about the new `getSubsystemByName()` function? Pick one of the following responses:
 1. Agree
